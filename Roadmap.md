@@ -8,13 +8,17 @@
 
 - [ ] implementar lógica de colisões paredes
 
-- [ ] adicionar inimigos
+- [ ] adicionar inimigos(4)
 
-    - [ ] lógica de movimentação de inimigos
+    - [ ] lógica de movimentação de inimigos, diferente para cada um
 
-    - [ ] colisões com inimigos
+    - [ ] colisões com inimigos, perda de vida, condição de derrota, game over
 
-- [ ] pontos, condição de vitória e derrota, game over
+- [ ] bolinhas, pontos, condição de vitória
+
+- [ ] bolas especiais, mudança comportamento inimigos
+
+- [ ] HUD, com informações de vidas score e fase, e escore maximo
 
 - [ ] adicionar sons e música
 
