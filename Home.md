@@ -1,3 +1,3 @@
 Welcome to the SaintMan wiki!
 
-[Roadmap](../Roadmap)
+[Roadmap](Roadmap)
