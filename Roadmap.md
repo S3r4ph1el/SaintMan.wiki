@@ -2,11 +2,13 @@
 
 ## próximos objetivos e passos para o projeto:
 
-- [ ] renderizar fundo, player e objetos
+- [x] renderizar fundo, player e objetos
 
-- [ ] implementar lógica de movimento
+- [x] implementar lógica de movimento
 
-- [ ] implementar lógica de colisões paredes
+- [x] implementar lógica de colisões paredes
+
+- [x] implementar colisões com pontos e sistema de score
 
 - [ ] adicionar inimigos(4)
 
@@ -14,7 +16,7 @@
 
     - [ ] colisões com inimigos, perda de vida, condição de derrota, game over
 
-- [ ] bolinhas, pontos, condição de vitória
+- [ ] condição de vitória
 
 - [ ] bolas especiais, mudança comportamento inimigos
 
